@@ -24,3 +24,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@import "tailwindcss";
+
+@theme {
+  --color-twitterWhite: #e7e9ea;
+  --color-twitterBlue: #308CD8;
+  --color-twitterBorder: #2f3336;
+  --color-twitterLightGray: #71767b;
+  --color-twitterDarkGray: #17181C;
+}
