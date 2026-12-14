@@ -3,12 +3,11 @@ import { Schema, models, model } from "mongoose"
 const UserSchema = new Schema(
   {
     name: String,
-    email: { type: String, required: true, unique: true },
+    email: String,
     image: String,
+    username: { type: String, unique: true, sparse: true },
   },
-  { timestamps: true }
+  { collection: "users", timestamps: true }
 )
 
-const User = models.User || model("User", UserSchema)
-
-export default User
+export default models.User || model("User", UserSchema)
